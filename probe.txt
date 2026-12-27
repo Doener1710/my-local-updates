@@ -1,6 +1,0 @@
-kalender: ja
-gmail: ja
-websuche: ja
-webfetch: nein
-openssl: ja
-python-cryptography: ja
